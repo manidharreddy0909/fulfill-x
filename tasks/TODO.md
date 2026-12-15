@@ -484,6 +484,11 @@
 | P06-ML-011 | Comprehensive Specification Docs & ADR-036 | P06-ML-010 | DONE |
 | P06-ML-012 | Full System Test Regression & Production Build Verification | P06-ML-011 | DONE |
 
+## Phase 1 — Render Free Demo Deployment
+
+| ID | Description | Dependencies | Status |
+|----|-------------|--------------|--------|
+| P01-REN-001 | Configure Render frontend and API services for a free in-memory demo | P01-AWS-011 | DONE |
 
 
 

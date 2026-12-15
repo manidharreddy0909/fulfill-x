@@ -93,6 +93,13 @@ npm run dev
 
 Visit local frontend at `http://localhost:5173` and backend API at `http://localhost:8000/docs`.
 
+## Render Demo Deployment
+
+FULFILL-X can be deployed as a free Render demo with a static frontend and a
+FastAPI backend. The demo uses mock AI and in-memory state, so data is not
+persistent across backend restarts. See
+[Render Deployment](docs/RENDER_DEPLOYMENT.md) for setup steps and limitations.
+
 ---
 
 ## Documentation Index
@@ -107,6 +114,7 @@ Visit local frontend at `http://localhost:5173` and backend API at `http://local
 | [docs/MASTER_PLAN.md](docs/MASTER_PLAN.md) | Architectural Vision & Phase Roadmap |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | System Runtime Architecture |
 | [docs/AWS_ARCHITECTURE.md](docs/AWS_ARCHITECTURE.md) | AWS Deployment Specification |
+| [docs/RENDER_DEPLOYMENT.md](docs/RENDER_DEPLOYMENT.md) | Free Render Demo Deployment |
 
 ---
 

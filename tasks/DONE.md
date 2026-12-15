@@ -491,6 +491,12 @@
 | P01-AWS-010 | ADR-031: AWS Production Infrastructure & Deployment Readiness | DONE | ADR committed PASS | TBD |
 | P01-AWS-011 | System Test Regression & Production Build Verification | DONE | 149/149 pytest PASS (0 warnings), npm run build PASS | TBD |
 
+## Phase 1 — Render Free Demo Deployment
+
+| ID | Description | Status | Verification | Commit |
+|----|-------------|--------|--------------|--------|
+| P01-REN-001 | Configure Render frontend and API services for a free in-memory demo | DONE | Blueprint YAML parsed; frontend production build passed with Render API/WSS URLs; 8 backend smoke tests passed; backend `/health` passed on injected `PORT` | `8b4822f` |
+
 ---
 
 *Commit hashes to be filled in after `git commit` completes.*

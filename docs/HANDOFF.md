@@ -7,6 +7,27 @@
 
 ---
 
+## Phase 1 Render Demo Deployment Setup
+
+**Date**: 2026-12-15
+**Task**: `P01-REN-001`
+**Status**: Render Blueprint prepared and locally verified; account-side
+Blueprint creation remains user action.
+
+- Added `render.yaml` with a free static frontend and FastAPI API service.
+- The frontend is configured for the API and WebSocket hostnames; backend CORS
+  permits the static site origin.
+- The demo uses mock AI and in-memory persistence; service restarts discard
+  state and free web services may sleep.
+- Deployment instructions are in `docs/RENDER_DEPLOYMENT.md`; architecture
+  choice is recorded as ADR-041.
+- Frontend production build passed with the Render API/WSS URLs; 8 backend
+  production smoke tests passed; `/health` passed using an injected `PORT`.
+- PR #11 must be merged before the user connects the GitHub repo to Render and
+  applies the Blueprint.
+
+---
+
 ## Phase 02 Handoff — World Model + Synthetic Data Vertical Slice Complete
 
 **Date**: 2026-09-19

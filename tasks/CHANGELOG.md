@@ -3,6 +3,16 @@
 All significant changes to the project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.8.0] — 2026-12-15 — Render Free Demo Deployment
+
+### Added
+
+- Added `render.yaml` for a free Render Static Site frontend and FastAPI backend.
+- Documented Render deployment steps, service URLs, and free-tier limitations.
+- Recorded ADR-041; the Render demo uses mock AI and ephemeral in-memory state.
+- Declared NetworkX and SQLAlchemy's asyncio extra, required by backend imports.
+- Verified the Vite production build, backend production smoke tests, dynamic-port health check, and Blueprint structure.
+
 ## [1.7.0] — 2026-09-20 — Phase 7: Graph Neural Networks & Causal Intelligence Platform
 
 ### Added
