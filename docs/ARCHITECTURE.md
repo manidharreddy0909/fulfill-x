@@ -313,4 +313,21 @@ graph TD
 
 ---
 
+## 14. Render Free Demo Topology
+
+The optional Render demo keeps static assets and the API in separate services:
+
+```mermaid
+graph LR
+    Browser["Browser Client"] -->|"HTTPS"| Static["Render Static Site (Vite SPA)"]
+    Static -->|"HTTPS /api/*"| API["Render Web Service (FastAPI)"]
+    Static -->|"WSS /ws"| API
+    API --> Memory["In-process demo state"]
+    API --> Mock["Mock AI Provider"]
+```
+
+The Render Blueprint uses free plans, `PERSISTENCE_MODE=memory`, and the mock
+provider. It is a low-cost demonstration target, not a replacement for the
+AWS production topology in Section 12.
+
 *See `docs/DECISION_LOG.md` for all recorded architecture decisions.*

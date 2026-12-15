@@ -977,6 +977,42 @@ Every LLM proposal passes through: Pydantic Schema Validation → Constraint Eng
 
 *Last updated: Phase 10 — Multi-Tenant Enterprise + Production + Resilience OS Complete*
 
+## ADR-041: Render Free-Tier Demo Hosting
+
+**Date**: 2026-12-15
+**Status**: ACCEPTED
+**Phase**: 1 (Post-v1.0 Expansion)
+
+**Context**: FULFILL-X has AWS Terraform for production infrastructure, but a
+low-cost public demo is also needed. The frontend and backend must be hosted
+separately on Render because the existing Nginx configuration relies on the
+Docker Compose service name `backend`, which is not available between Render
+services.
+
+**Options Considered**:
+1. Keep AWS ECS, ALB, S3, and CloudFront as the only deployment target.
+2. Use Render Static Site for the Vite frontend and a Render Web Service for
+   FastAPI.
+3. Deploy the combined root Dockerfile as one service.
+
+**Decision**: Add a Render Blueprint with separate free frontend and backend
+services. Configure the frontend's API/WebSocket origins and backend CORS
+origin explicitly. Use the existing mock AI provider and in-memory persistence
+for the demo; do not provision a paid database or Redis service.
+
+**Rationale**:
+- Avoids AWS credentials and billable infrastructure for an initial demo.
+- Keeps the static frontend independently served and supports the backend's
+  REST and WebSocket APIs.
+- Preserves AWS as the documented production deployment architecture.
+
+**Consequences**:
+- Render free web services may spin down after inactivity.
+- Backend state is ephemeral and resets on restart or redeploy.
+- The mock AI provider is used; external AI credentials are not configured.
+- Production persistence, scaling, and availability still require a managed
+  data layer and production hosting.
+
 
 
 
