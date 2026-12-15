@@ -23,7 +23,8 @@ Blueprint creation remains user action.
   choice is recorded as ADR-041.
 - Frontend production build passed with the Render API/WSS URLs; 8 backend
   production smoke tests passed; `/health` passed using an injected `PORT`.
-- User must connect the GitHub repo to Render and apply the Blueprint.
+- PR #11 must be merged before the user connects the GitHub repo to Render and
+  applies the Blueprint.
 
 ---
 

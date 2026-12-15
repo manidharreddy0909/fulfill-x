@@ -495,7 +495,7 @@
 
 | ID | Description | Status | Verification | Commit |
 |----|-------------|--------|--------------|--------|
-| P01-REN-001 | Configure Render frontend and API services for a free in-memory demo | DONE | Blueprint YAML parsed; frontend production build passed with Render API/WSS URLs; 8 backend smoke tests passed; backend `/health` passed on injected `PORT` | TBD |
+| P01-REN-001 | Configure Render frontend and API services for a free in-memory demo | DONE | Blueprint YAML parsed; frontend production build passed with Render API/WSS URLs; 8 backend smoke tests passed; backend `/health` passed on injected `PORT` | `8b4822f` |
 
 ---
 
